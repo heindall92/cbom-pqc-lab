@@ -1,0 +1,56 @@
+CBOM & PQC Lab para Banca · Licencia propietaria
+Copyright (c) 2026 Yoandy Ramírez Delgado. Todos los derechos reservados.
+
+CBOM & PQC Lab para Banca (el código fuente, las muestras, los textos, el
+diseño y la documentación de este repositorio) es obra de Yoandy Ramírez
+Delgado.
+
+1. Lo que está permitido
+   a) Usar la aplicación publicada (en el navegador, en local o su versión
+      web) para aprender, de forma personal y sin fines comerciales.
+   b) Consultar el código fuente en este repositorio.
+
+2. Lo que no está permitido sin autorización previa y por escrito del autor
+   a) Copiar, reproducir o redistribuir el código, el contenido o el diseño,
+      total o parcialmente.
+   b) Modificarlos o crear obras derivadas a partir de ellos.
+   c) Publicarlos, sublicenciarlos, venderlos o usarlos con fines comerciales,
+      incluida la formación de pago.
+   d) Presentar este trabajo, o una parte de él, como propio, o retirar o
+      alterar este aviso de autoría.
+
+3. Bifurcaciones (forks)
+   La bifurcación dentro de GitHub que permiten sus Condiciones de servicio
+   no concede ningún otro derecho de los descritos en el punto 2.
+
+4. Contribuciones
+   El proyecto no acepta contribuciones externas. Las solicitudes de
+   integración (pull requests) de terceros se cierran sin revisarlas ni
+   integrarlas.
+
+5. Componentes de terceros
+   Los componentes de terceros conservan su propia licencia, que prevalece
+   sobre esta en lo que a ellos se refiere:
+   - iconos de Lucide (ISC);
+   - tipografía Inter (SIL OFL 1.1).
+
+6. Sin garantía
+   El software se proporciona «tal cual», sin garantía de ningún tipo. El
+   autor no responde de los daños que se deriven de su uso.
+
+Para cualquier permiso: Yoandy Ramírez Delgado, https://github.com/heindall92
+
+-------------------------------------------------------------------------------
+
+CBOM & PQC Lab para Banca · Proprietary licence
+Copyright (c) 2026 Yoandy Ramírez Delgado. All rights reserved.
+
+You may use the published application for personal, non-commercial learning
+and view the source code in this repository. Copying, redistributing,
+modifying, creating derivative works, publishing, sublicensing, selling or
+presenting this work as your own requires the author's prior written
+permission. Forking on GitHub under its Terms of Service grants no other
+rights. External contributions are not accepted. Third-party components keep
+their own licences (Lucide ISC, Inter SIL OFL 1.1). The software is
+provided "as is", without warranty of any kind. The Spanish text above
+prevails.
